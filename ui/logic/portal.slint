@@ -1,0 +1,10 @@
+// SPDX-FileCopyrightText: 2026 Spencer
+// SPDX-License-Identifier: AGPL-3.0-only
+
+export global PortalLogic {
+  in-out property <string> path;
+  in-out property <bool> visible: false;
+  callback grant();
+  callback not_now(); // maybe rename to skip?
+  callback never_ask();
+}

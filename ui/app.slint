@@ -5,6 +5,7 @@ import "./fonts/Inter/InterVariable.ttf";
 import "./fonts/Inter/InterVariable-Italic.ttf";
 
 import { BackupListDialog } from "./components/backup_list_dialog.slint";
+import { PortalDialog } from "./components/portal_dialog.slint";
 import { NavItem } from "./components/nav_item.slint";
 import { Notification } from "./components/notification.slint";
 import { AppLogic } from "./logic/app.slint";
@@ -12,6 +13,7 @@ import { BackupListLogic } from "./logic/backup_list.slint";
 import { FirstTimeSetup } from "./first_time_setup.slint";
 import { GameLogic } from "./logic/game.slint";
 import { NotificationLogic } from "./logic/notification.slint";
+import { PortalLogic } from "./logic/portal.slint";
 import { RestoreLogic } from "./logic/restore.slint";
 import { UpdaterLogic } from "./logic/updater.slint";
 import { About } from "./screens/about.slint";
@@ -24,6 +26,7 @@ import { Updater } from "./updater.slint";
 
 export { AppLogic, BackupListLogic, GamesScreenLogic, GameLogic, NotificationLogic, SettingsScreenLogic }
 export { FirstTimeSetup, SetupLogic }
+export { PortalLogic }
 export { RestoreDialog, RestoreLogic }
 export { Updater, UpdaterLogic }
 
@@ -105,4 +108,5 @@ export component App inherits Window {
   }
 
   if BackupListLogic.visible: BackupListDialog {}
+  if Platform.os == OperatingSystemType.linux && PortalLogic.visible: PortalDialog {}
 }

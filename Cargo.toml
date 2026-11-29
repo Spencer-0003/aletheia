@@ -40,6 +40,7 @@ zstd = "0.14.0"
 
 [target.'cfg(unix)'.dependencies]
 slint = { version = "1.19.1", default-features = false, features = ["accessibility", "backend-winit", "renderer-femtovg-wgpu", "compat-1-2", "std"] }
+xattr = "1.7.0"
 
 [target.'cfg(windows)'.dependencies]
 quick-xml = { version = "0.42.0", features = ["serialize"] }

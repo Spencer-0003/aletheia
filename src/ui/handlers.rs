@@ -3,3 +3,6 @@
 
 pub mod games;
 pub mod settings;
+
+#[cfg(flatpak_build)]
+pub mod portal;

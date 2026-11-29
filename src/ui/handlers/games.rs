@@ -13,6 +13,9 @@ use std::path::Path;
 use std::rc::Rc;
 use std::time::{Duration, SystemTime};
 
+#[cfg(flatpak_build)]
+use super::portal;
+
 fn gather_backup_entries(folder: &Path) -> Vec<BackupEntry> {
     list_backups(folder)
         .into_iter()
@@ -85,6 +88,9 @@ pub fn setup(app: &slint::Weak<App>, config: &Rc<RefCell<AletheiaConfig>>) {
             games_screen_logic.set_selected_games(ModelRc::new(VecModel::from(ui_selected_games)));
             games_screen_logic
                 .set_all_filtered_selected(ui_games_model.row_count() > 0 && ui_games_model.iter().all(|game| game.selected));
+
+            #[cfg(flatpak_build)]
+            portal::prompt_if_needed(&app_weak);
         }
     });
 

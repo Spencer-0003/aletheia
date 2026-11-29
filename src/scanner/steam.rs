@@ -56,20 +56,30 @@ impl SteamScanner {
             return vec![];
         };
 
-        roots
+        let mut unreadable = vec![];
+        let libraries = roots
             .into_iter()
             .filter_map(|root| {
-                let resolved = Library::from_dir(&root)
-                    .ok()
-                    .or_else(|| portal::granted_for(&root).and_then(|granted| Library::from_dir(&granted).ok()));
+                let path = if root.exists() {
+                    root.clone()
+                } else {
+                    portal::granted_for(&root).unwrap_or_else(|| root.clone())
+                };
 
-                if resolved.is_none() {
-                    log::warn!("Failed to access Steam library, possibly blocked by Flatpak.");
+                let library = Library::from_dir(&path)
+                    .map_err(|e| log::warn!("Failed to access Steam library {}, possibly blocked by Flatpak.", root.display()))
+                    .ok();
+
+                if library.is_none() && !path.exists() {
+                    unreadable.push(root);
                 }
 
-                resolved
+                library
             })
-            .collect()
+            .collect();
+
+        portal::set_unreadable(unreadable);
+        libraries
     }
 
     #[cfg(not(flatpak_build))]

@@ -62,6 +62,9 @@ fn main() {
             default
         });
 
+        #[cfg(flatpak_build)]
+        portal::init(&cfg);
+
         if cmd.ends_with(".aletheia") {
             ui::run_restore_dialog(&cfg, &cmd);
             return;
