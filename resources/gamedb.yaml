@@ -2087,9 +2087,9 @@ Split Fiction:
 Stardew Valley:
   files:
     linux:
-      - "{XDGConfig}/StardewValley/Saves/*"
+      - "{XDGConfig}/StardewValley/Saves/**/*"
     windows:
-      - "{AppData}/StardewValley/Saves/*"
+      - "{AppData}/StardewValley/Saves/**/*"
   store_ids:
     gog: 1453375253
     steam: 413150
