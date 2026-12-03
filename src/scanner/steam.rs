@@ -60,18 +60,17 @@ impl SteamScanner {
         let libraries = roots
             .into_iter()
             .filter_map(|root| {
-                let path = if root.exists() {
-                    root.clone()
-                } else {
-                    portal::granted_for(&root).unwrap_or_else(|| root.clone())
-                };
+                let library = Library::from_dir(&root)
+                    .ok()
+                    .or_else(|| portal::granted_for(&root).and_then(|granted| Library::from_dir(&granted).ok()));
 
-                let library = Library::from_dir(&path)
-                    .map_err(|e| log::warn!("Failed to access Steam library {}, possibly blocked by Flatpak.", root.display()))
-                    .ok();
-
-                if library.is_none() && !path.exists() {
-                    unreadable.push(root);
+                if library.is_none() {
+                    if root.exists() {
+                        log::warn!("Steam library {} doesn't have a readable steamapps folder.", root.display());
+                    } else {
+                        log::warn!("Failed to access Steam library {}, possibly blocked by Flatpak.", root.display());
+                        unreadable.push(root);
+                    }
                 }
 
                 library

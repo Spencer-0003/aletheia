@@ -57,12 +57,10 @@ pub fn skip_for_session(path: &Path) {
 }
 
 pub fn grant_candidate(expected_host: &Path, picked: &Path) -> Option<GrantedFolder> {
-    let looks_right = state().unreadable.iter().find(|(path, _)| path == expected_host)?.1;
-
     let host = host_path_of(picked).unwrap_or_else(|| expected_host.to_owned());
     let folder = GrantedFolder { host, sandbox: picked.to_owned() };
 
-    folder.resolve(expected_host).filter(|path| looks_right(path)).map(|_| folder)
+    folder.resolve(expected_host).filter(|path| path.is_dir()).map(|_| folder)
 }
 
 fn host_path_of(sandbox_path: &Path) -> Option<PathBuf> {
