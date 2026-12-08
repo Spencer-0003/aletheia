@@ -43,8 +43,12 @@ pub fn granted_for(host: &Path) -> Option<PathBuf> {
     state().granted.iter().find_map(|folder| folder.resolve(host))
 }
 
-pub fn set_unreadable(unreadable: Vec<PathBuf>) {
-    state().unreadable = unreadable;
+pub fn add_unreadable(unreadable: Vec<PathBuf>) {
+    state().unreadable.extend(unreadable);
+}
+
+pub fn clear_unreadable() {
+    state().unreadable.clear();
 }
 
 pub fn next_prompt() -> Option<PathBuf> {

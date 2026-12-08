@@ -77,7 +77,7 @@ impl SteamScanner {
             })
             .collect();
 
-        portal::set_unreadable(unreadable);
+        portal::add_unreadable(unreadable);
         libraries
     }
 

@@ -97,6 +97,9 @@ pub fn get_installed_games_with_db() -> (HashMap<String, GameDbEntry>, Vec<Game>
 }
 
 fn scan_installed_games(db: &HashMap<String, GameDbEntry>) -> Vec<Game> {
+    #[cfg(flatpak_build)]
+    portal::clear_unreadable();
+
     let mut steam_index: HashMap<u32, &String> = HashMap::new();
     let mut gog_index: HashMap<i64, &String> = HashMap::new();
     let mut alias_index: HashMap<&str, &String> = HashMap::new();
@@ -163,7 +166,7 @@ fn scan_installed_games(db: &HashMap<String, GameDbEntry>) -> Vec<Game> {
         unreadable.sort();
         unreadable.dedup_by(|path, kept| path.starts_with(kept));
 
-        portal::set_unreadable(unreadable);
+        portal::add_unreadable(unreadable);
     }
 
     games
