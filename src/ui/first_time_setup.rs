@@ -44,7 +44,11 @@ pub fn run_first_time_setup() -> Option<Config> {
                 #[expect(clippy::cast_possible_truncation, clippy::cast_sign_loss, reason = "UI is capped at 255 max backups")]
                 max_backups: setup_logic.get_max_backups() as u8,
                 #[cfg(feature = "updater")]
-                check_for_updates: default_config.check_for_updates
+                check_for_updates: default_config.check_for_updates,
+                #[cfg(flatpak_build)]
+                granted_folders: vec![],
+                #[cfg(flatpak_build)]
+                declined_folders: vec![]
             });
 
             first_time_setup.hide().unwrap();

@@ -8,6 +8,9 @@ use crate::config::Config as AletheiaConfig;
 use std::cell::RefCell;
 use std::rc::Rc;
 
+#[cfg(flatpak_build)]
+use super::handlers::portal;
+
 #[cfg(all(feature = "updater", not(debug_assertions)))]
 use crate::updater;
 
@@ -39,6 +42,9 @@ pub fn run(config: &AletheiaConfig) {
         }
     }
 
+    #[cfg(flatpak_build)]
+    crate::portal::init(config);
+
     let app = App::new().unwrap();
     let app_weak = app.as_weak();
     let cfg = Rc::new(RefCell::new(config.clone()));
@@ -48,6 +54,9 @@ pub fn run(config: &AletheiaConfig) {
     setup_app_handlers(&app);
     games::setup(&app_weak, &cfg);
     settings::setup(&app_weak, &cfg);
+
+    #[cfg(flatpak_build)]
+    portal::setup(&app_weak, &cfg);
 
     #[cfg(all(unix, not(target_os = "macos")))]
     {

@@ -86,7 +86,7 @@ impl HeroicScanner {
 
     #[cfg(unix)]
     fn get_wine_prefix(heroic_path: &Path, app_name: &str, platform: &str) -> Option<PathBuf> {
-        if platform != "Windows" && platform != "windows" {
+        if !platform.eq_ignore_ascii_case("windows") {
             // GOG uses "windows" while custom games use "Windows" for some reason
             return None;
         }

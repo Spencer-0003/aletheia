@@ -1,0 +1,102 @@
+// SPDX-FileCopyrightText: 2026 Spencer
+// SPDX-License-Identifier: AGPL-3.0-only
+
+import { Button } from "./button.slint";
+import { PortalLogic } from "../logic/portal.slint";
+import { ThemeLogic } from "../logic/theme.slint";
+
+export component PortalDialog inherits Rectangle {
+  background: rgba(0, 0, 0, 0.5);
+
+  TouchArea {
+    scroll-event => { accept } // Prevent scroll events being passed to the game screen
+    clicked => PortalLogic.not_now();
+  }
+
+  Rectangle {
+    width: 480px;
+    height: content.preferred-height;
+    background: ThemeLogic.colors.surface;
+    border-radius: 8px;
+
+    // Swallow clicks on the card itself so they don't count as clicking outside
+    TouchArea {}
+
+    content := VerticalLayout {
+      padding: 24px;
+      spacing: 16px;
+
+      VerticalLayout {
+        spacing: 6px;
+
+        Text {
+          text: @tr("Allow access to a folder");
+          color: ThemeLogic.colors.text_primary;
+          font-size: 18px;
+          font-weight: 600;
+        }
+
+        Text {
+          text: @tr("Aletheia can't see the folder below from inside Flatpak. Grant access to include the games stored there.");
+          color: ThemeLogic.colors.text_secondary;
+          font-size: 14px;
+          wrap: word-wrap;
+        }
+      }
+
+      Rectangle {
+        background: ThemeLogic.colors.background;
+        border-color: ThemeLogic.colors.border_hover;
+        border-width: 1px;
+        border-radius: 6px;
+
+        VerticalLayout {
+          padding: 12px;
+
+          Text {
+            text: PortalLogic.path;
+            color: ThemeLogic.colors.text_primary;
+            font-size: 13px;
+            wrap: char-wrap;
+          }
+        }
+      }
+
+      Text {
+        text: @tr("If this folder doesn't exist anymore, for example because its drive is disconnected, choose \"Don't ask again\".");
+        color: ThemeLogic.colors.text_muted;
+        font-size: 12px;
+        wrap: word-wrap;
+      }
+
+      HorizontalLayout {
+        spacing: 12px;
+        alignment: end;
+
+        Button {
+          text: @tr("Don't ask again");
+          background: ThemeLogic.colors.secondary;
+          width: 140px;
+          height: 36px;
+          clicked => PortalLogic.never_ask();
+        }
+
+        Button {
+          text: @tr("Not now");
+          background: ThemeLogic.colors.secondary;
+          width: 100px;
+          height: 36px;
+          clicked => PortalLogic.not_now();
+        }
+
+        Button {
+          text: @tr("Grant access");
+          background: ThemeLogic.colors.primary;
+          width: 130px;
+          height: 36px;
+          clicked => PortalLogic.grant();
+        }
+      }
+    }
+  }
+}

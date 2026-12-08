@@ -12,6 +12,9 @@ use std::fs::{File, create_dir_all, read_to_string, write};
 #[cfg(all(unix, not(target_os = "macos")))]
 use crate::scanner::LutrisScanner;
 
+#[cfg(flatpak_build)]
+use crate::portal;
+
 #[cfg(any(windows, target_os = "macos"))]
 use crate::scanner::GOGScanner;
 
@@ -94,6 +97,9 @@ pub fn get_installed_games_with_db() -> (HashMap<String, GameDbEntry>, Vec<Game>
 }
 
 fn scan_installed_games(db: &HashMap<String, GameDbEntry>) -> Vec<Game> {
+    #[cfg(flatpak_build)]
+    portal::clear_unreadable();
+
     let mut steam_index: HashMap<u32, &String> = HashMap::new();
     let mut gog_index: HashMap<i64, &String> = HashMap::new();
     let mut alias_index: HashMap<&str, &String> = HashMap::new();
@@ -130,6 +136,38 @@ fn scan_installed_games(db: &HashMap<String, GameDbEntry>) -> Vec<Game> {
     games.extend(HeroicScanner::get_games());
     games.extend(ItchScanner::get_games());
     games.extend(SteamScanner::get_games());
+
+    #[cfg(flatpak_build)]
+    {
+        let mut unreadable = vec![];
+
+        let paths = games
+            .iter_mut()
+            .filter(|game| game.source != "Steam") // Steam is handled inside it's scanner by steamlocate
+            .flat_map(|game| [&mut game.installation_dir, &mut game.prefix])
+            .flatten();
+
+        for path in paths {
+            if path.exists() {
+                continue;
+            }
+
+            if let Some(granted) = portal::granted_for(path).filter(|granted| granted.exists()) {
+                *path = granted;
+            } else if let Some(parent) = path.parent()
+                && !parent.exists()
+                && !unreadable.iter().any(|unreadable| parent.starts_with(unreadable))
+            {
+                log::warn!("Failed to access {}, possibly blocked by Flatpak.", path.display());
+                unreadable.push(parent.to_owned());
+            }
+        }
+
+        unreadable.sort();
+        unreadable.dedup_by(|path, kept| path.starts_with(kept));
+
+        portal::add_unreadable(unreadable);
+    }
 
     games
         .into_iter()

@@ -40,6 +40,9 @@ pub fn restore_archive(reader: &ArchiveReader, game: &Game, db_entry: &GameDbEnt
     let steam_id = config.steam_account_id.as_deref();
     let sandbox = sandbox_root(game);
 
+    #[cfg(all(unix, not(target_os = "macos")))]
+    let sandbox = sandbox_root(game);
+
     for entry in &reader.files {
         let shrunk_path = Path::new(&entry.shrunk_path);
         if !matches_known_pattern(shrunk_path, db_entry) {

@@ -24,6 +24,9 @@ mod scanner;
 mod ui;
 mod utils;
 
+#[cfg(flatpak_build)]
+mod portal;
+
 #[cfg(all(feature = "updater", not(debug_assertions)))]
 mod updater;
 
@@ -58,6 +61,9 @@ fn main() {
             config::Config::save(&default);
             default
         });
+
+        #[cfg(flatpak_build)]
+        portal::init(&cfg);
 
         if cmd.ends_with(".aletheia") {
             ui::run_restore_dialog(&cfg, &cmd);

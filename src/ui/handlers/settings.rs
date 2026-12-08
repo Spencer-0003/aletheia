@@ -48,7 +48,11 @@ pub fn setup(app: &slint::Weak<App>, config: &Rc<RefCell<AletheiaConfig>>) {
                 #[expect(clippy::cast_possible_truncation, clippy::cast_sign_loss, reason = "UI is capped at 255 max backups")]
                 max_backups: ui_cfg.max_backups as u8,
                 #[cfg(feature = "updater")]
-                check_for_updates: ui_cfg.check_for_updates
+                check_for_updates: ui_cfg.check_for_updates,
+                #[cfg(flatpak_build)]
+                granted_folders: cfg.borrow().granted_folders.clone(),
+                #[cfg(flatpak_build)]
+                declined_folders: cfg.borrow().declined_folders.clone()
             };
 
             settings_logic.set_previous_save_dir(ui_cfg.save_dir);

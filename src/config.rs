@@ -7,6 +7,9 @@ use std::path::PathBuf;
 #[cfg(not(target_os = "macos"))]
 use std::fs::{File, create_dir_all};
 
+#[cfg(flatpak_build)]
+use crate::portal::GrantedFolder;
+
 #[cfg(target_os = "macos")]
 use std::fs::File;
 
@@ -18,7 +21,11 @@ pub struct Config {
     pub steam_account_id: Option<String>,
     pub max_backups: u8,
     #[cfg(feature = "updater")]
-    pub check_for_updates: bool
+    pub check_for_updates: bool,
+    #[cfg(flatpak_build)]
+    pub granted_folders: Vec<GrantedFolder>,
+    #[cfg(flatpak_build)]
+    pub declined_folders: Vec<PathBuf>
 }
 
 impl Config {
@@ -120,7 +127,11 @@ impl Default for Config {
             steam_account_id: None,
             max_backups: 3,
             #[cfg(feature = "updater")]
-            check_for_updates: true
+            check_for_updates: true,
+            #[cfg(flatpak_build)]
+            granted_folders: vec![],
+            #[cfg(flatpak_build)]
+            declined_folders: vec![]
         }
     }
 }

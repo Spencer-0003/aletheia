@@ -1,10 +1,13 @@
 // SPDX-FileCopyrightText: 2025-2026 Spencer
 // SPDX-License-Identifier: AGPL-3.0-only
 
-use crate::scanner::{Game, SteamScanner};
+use crate::scanner::SteamScanner;
 use std::env::{home_dir, var_os};
 use std::fs::read_dir;
 use std::path::{Path, PathBuf};
+
+#[cfg(all(unix, not(target_os = "macos")))]
+use crate::scanner::Game;
 
 #[cfg(all(unix, not(target_os = "macos")))]
 use std::ffi::OsString;
@@ -108,24 +111,19 @@ fn path_contains_subpath(haystack: &Path, needle: &str) -> bool {
 }
 
 #[cfg(all(unix, not(target_os = "macos")))]
-fn steam_flatpak_root() -> PathBuf {
-    home().join(".var/app/com.valvesoftware.Steam")
-}
-
-#[cfg(all(unix, not(target_os = "macos")))]
 pub fn sandbox_root(game: &Game) -> Option<PathBuf> {
-    if game.source != "Steam" {
-        return None;
-    }
+    let apps = home().join(".var/app");
 
-    let root = steam_flatpak_root();
-    let in_sandbox = |path: &Path| path.starts_with(&root);
+    let steam_dir = if game.source == "Steam" {
+        steamlocate::SteamDir::locate().ok()
+    } else {
+        None
+    };
 
-    let flatpak = game.installation_dir.as_deref().is_some_and(in_sandbox)
-        || game.prefix.as_deref().is_some_and(in_sandbox)
-        || steamlocate::SteamDir::locate().is_ok_and(|dir| in_sandbox(dir.path()));
-
-    flatpak.then_some(root)
+    [game.installation_dir.as_deref(), game.prefix.as_deref(), steam_dir.as_ref().map(steamlocate::SteamDir::path)]
+        .into_iter()
+        .flatten()
+        .find_map(|path| Some(apps.join(path.strip_prefix(&apps).ok()?.components().next()?)))
 }
 
 #[cfg(all(unix, not(target_os = "macos")))]
@@ -511,12 +509,38 @@ mod tests {
     #[test]
     #[cfg(all(unix, not(target_os = "macos")))]
     fn test_path_expansion_xdg_flatpak() {
-        let steam_flatpak = steam_flatpak_root();
-        let save_file = Path::new("{XDGData}/Terraria/Players/UnitTest.plr");
+        const APPS: [&str; 4] = ["com.valvesoftware.Steam", "net.lutris.Lutris", "com.heroicgameslauncher.hgl", "io.itch.itch"];
 
+        let apps = home().join(".var/app");
+        let game = |installation_dir: PathBuf| Game {
+            name: "Unit Test".into(),
+            id: None,
+            installation_dir: Some(installation_dir),
+            prefix: None,
+            source: "Unit Test".into()
+        };
+
+        for app_id in APPS {
+            let root = apps.join(app_id);
+            let sandbox = sandbox_root(&game(root.join("data/Games/Unit Test")));
+
+            assert_eq!(sandbox, Some(root.clone()));
+            assert_eq!(
+                expand_path(Path::new("{XDGConfig}/Unit Test/save.sav"), None, None, None, sandbox.as_deref()),
+                root.join("config/Unit Test/save.sav")
+            );
+            assert_eq!(
+                expand_path(Path::new("{XDGData}/Unit Test/save.sav"), None, None, None, sandbox.as_deref()),
+                root.join("data/Unit Test/save.sav")
+            );
+        }
+
+        let native = sandbox_root(&game(home().join("Games/Unit Test")));
+
+        assert_eq!(native, None);
         assert_eq!(
-            expand_path(save_file, None, None, None, Some(&steam_flatpak)),
-            steam_flatpak.join("data/Terraria/Players/UnitTest.plr")
+            expand_path(Path::new("{XDGConfig}/Unit Test/save.sav"), None, None, None, native.as_deref()),
+            config().join("Unit Test/save.sav")
         );
     }
 }
