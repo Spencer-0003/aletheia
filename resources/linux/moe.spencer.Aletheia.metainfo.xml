@@ -50,6 +50,16 @@ SPDX-License-Identifier: CC0-1.0
   </screenshots>
 
   <releases>
+    <release version="2.1.1" date="TBD">
+      <url type="details">https://github.com/Spencer-0003/aletheia/releases/tag/2.1.1</url>
+      <description>
+        <p>Flatpak: Remove /run/media permission.</p>
+        <p>Operations: Fix XDG variables from flatpak games.</p>
+        <p>GameDB: Fix Stardew Valley.</p>
+        <p>GameDB: Update MikuPan's save locations.</p>
+        <p>Flatpak: Use XDG Desktop Portal for library access.</p>
+      </description>
+    </release>
     <release version="2.1.0" date="2026-11-24">
       <url type="details">https://github.com/Spencer-0003/aletheia/releases/tag/2.1.0</url>
       <description>
