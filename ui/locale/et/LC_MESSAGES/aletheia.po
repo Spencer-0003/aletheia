@@ -1,11 +1,11 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-10-26 01:24+0000\n"
+"POT-Creation-Date: 2026-12-08 16:22+0000\n"
 "PO-Revision-Date: 2026-10-27 13:51+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
-"Language-Team: Estonian <https://hosted.weblate.org/projects/aletheia/ui/et/>"
-"\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/aletheia/ui/et/"
+">\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -13,92 +13,92 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.11.dev0\n"
 
-#: ui/screens/settings.slint:88
+#: ui/screens/settings.slint:85
 msgctxt "Settings"
 msgid "Game Data Location"
 msgstr "Mänguandmete asukoht"
 
-#: ui/screens/settings.slint:91
+#: ui/screens/settings.slint:88
 msgctxt "Settings"
 msgid "Choose where your games will be saved"
 msgstr "Määra asukoht oma mängude salvestamiseks"
 
-#: ui/screens/settings.slint:108
+#: ui/screens/settings.slint:105
 msgctxt "Settings"
 msgid "Browse"
 msgstr "Sirvi"
 
-#: ui/screens/settings.slint:117
+#: ui/screens/settings.slint:114
 msgctxt "Settings"
 msgid "Steam Account"
 msgstr "Steami kasutajakonto"
 
-#: ui/screens/settings.slint:123
+#: ui/screens/settings.slint:120
 msgctxt "Settings"
 msgid "Choose the Steam account for your games"
 msgstr "Vali Steami kasutajakonto oma mängude jaoks"
 
-#: ui/screens/settings.slint:129
+#: ui/screens/settings.slint:126
 msgctxt "Settings"
 msgid "Only affects games that save in the Steam userdata directory"
 msgstr "Mõjutab vaid mänge, mis salvestavad andmeid Steami kasutajakausta"
 
-#: ui/screens/settings.slint:139
+#: ui/screens/settings.slint:136
 msgctxt "Settings"
 msgid "Select an account…"
 msgstr "Vali kasutajakonto…"
 
-#: ui/screens/settings.slint:147
+#: ui/screens/settings.slint:144
 msgctxt "Settings"
 msgid "GameDB"
 msgstr "GameDB"
 
-#: ui/screens/settings.slint:150
+#: ui/screens/settings.slint:147
 msgctxt "Settings"
 msgid "Download the latest copy of the GameDB"
 msgstr "Laadi alla GameDB viimane versioon"
 
-#: ui/screens/settings.slint:158
+#: ui/screens/settings.slint:155
 msgctxt "Settings"
 msgid "Update GameDB"
 msgstr "Uuenda GameDB-d"
 
-#: ui/screens/settings.slint:165
+#: ui/screens/settings.slint:162
 msgctxt "Settings"
 msgid "Backup Retention"
 msgstr "Varukoopiate säilitamine"
 
-#: ui/screens/settings.slint:168
+#: ui/screens/settings.slint:165
 msgctxt "Settings"
 msgid "How many backups to keep per game"
 msgstr "Kui mitu varukoopiat peaks mängu kohta säilitama"
 
-#: ui/screens/settings.slint:184
+#: ui/screens/settings.slint:181
 msgctxt "Settings"
 msgid "Updates"
 msgstr "Uuendused"
 
-#: ui/screens/settings.slint:187
+#: ui/screens/settings.slint:184
 msgctxt "Settings"
 msgid "Configure automatic update checking"
 msgstr "Seadista uuenduste olemasolu automaatset kontrollimist"
 
-#: ui/screens/settings.slint:197
+#: ui/screens/settings.slint:194
 msgctxt "Settings"
 msgid "Check for updates automatically"
 msgstr "Kontrolli uuendusi automaatselt"
 
-#: ui/screens/settings.slint:213
+#: ui/screens/settings.slint:210
 msgctxt "Settings"
 msgid "Save"
 msgstr "Salvesta"
 
-#: ui/screens/games.slint:32
+#: ui/screens/games.slint:29
 msgctxt "Games"
 msgid "No games found"
 msgstr "Ühtegi mängu ei leidu"
 
-#: ui/screens/games.slint:40
+#: ui/screens/games.slint:37
 msgctxt "Games"
 msgid ""
 "Only games in Aletheia's GameDB can be backed up. Update the GameDB from "
@@ -107,94 +107,94 @@ msgstr ""
 "Varundada saad vaid mänge, mis leiduvad Aletheia GameDB-s. Uute mängude "
 "lisamiseks peab GameDB-d täiendama."
 
-#: ui/screens/games.slint:55
+#: ui/screens/games.slint:51
 msgctxt "Games"
 msgid "Refresh"
 msgstr "Värskenda andmeid"
 
-#: ui/screens/games.slint:62
+#: ui/screens/games.slint:58
 msgctxt "Games"
 msgid "Contribute to the GameDB"
 msgstr "Tee kastööd GameDB täiendamisel"
 
-#: ui/screens/games.slint:79
+#: ui/screens/games.slint:75
 msgctxt "Games"
 msgid "Search games…"
 msgstr "Otsi mänge…"
 
-#: ui/screens/games.slint:85
+#: ui/screens/games.slint:81
 msgctxt "Games"
 msgid "Selecting {} / {} games"
 msgstr "Valin mänge: {} / {}"
 
-#: ui/screens/games.slint:98
+#: ui/screens/games.slint:94
 msgctxt "Games"
 msgid "Backup"
 msgstr "Varundus"
 
-#: ui/screens/games.slint:106
+#: ui/screens/games.slint:102
 msgctxt "Games"
 msgid "Restore"
 msgstr "Taastamine"
 
-#: ui/screens/games.slint:115
+#: ui/screens/games.slint:111
 msgctxt "Games"
 msgid "Clear Selection"
 msgstr "Eemalda valik"
 
-#: ui/screens/games.slint:115
+#: ui/screens/games.slint:111
 msgctxt "Games"
 msgid "Select All"
 msgstr "Vali kõik"
 
-#: ui/screens/games.slint:116
+#: ui/screens/games.slint:112
 msgctxt "Games"
 msgid "Clear Filtered"
 msgstr "Eemalda filtreeritu"
 
-#: ui/screens/games.slint:116
+#: ui/screens/games.slint:112
 msgctxt "Games"
 msgid "Select Filtered"
 msgstr "Vali filtreeritu"
 
-#: ui/screens/about.slint:31
+#: ui/screens/about.slint:28
 msgctxt "About"
 msgid "Application Info"
 msgstr "Rakenduse teave"
 
-#: ui/screens/about.slint:44
+#: ui/screens/about.slint:41
 msgctxt "About"
 msgid "Aletheia is an open-source game save backup tool"
 msgstr ""
 "Aletheia on avatud lähtekoodiga tarvik mängude salvestamise ja varundamise "
 "jaoks"
 
-#: ui/screens/about.slint:50
+#: ui/screens/about.slint:47
 msgctxt "About"
 msgid "Version: {}"
 msgstr "Versioon: {}"
 
-#: ui/screens/about.slint:56
+#: ui/screens/about.slint:53
 msgctxt "About"
 msgid "License: {}"
 msgstr "Litsents: {}"
 
-#: ui/screens/about.slint:62
+#: ui/screens/about.slint:59
 msgctxt "About"
 msgid "Logo by: {}"
 msgstr "Logo autor: {}"
 
-#: ui/screens/about.slint:74
+#: ui/screens/about.slint:72
 msgctxt "About"
 msgid "View Source Code"
 msgstr "Vaata lähtekoodi"
 
-#: ui/screens/about.slint:81
+#: ui/screens/about.slint:79
 msgctxt "About"
 msgid "View License"
 msgstr "Vaata litsentsi"
 
-#: ui/screens/about.slint:88
+#: ui/screens/about.slint:86
 msgctxt "About"
 msgid "Support the Project"
 msgstr "Toeta meie projekti"
@@ -320,17 +320,51 @@ msgctxt "Dropdown"
 msgid "Selected"
 msgstr "Valitud"
 
-#: ui/app.slint:57
+#: ui/components/portal_dialog.slint:33
+msgctxt "PortalDialog"
+msgid "Allow access to a folder"
+msgstr ""
+
+#: ui/components/portal_dialog.slint:40
+msgctxt "PortalDialog"
+msgid ""
+"Aletheia can't see the folder below from inside Flatpak. Grant access to "
+"include the games stored there."
+msgstr ""
+
+#: ui/components/portal_dialog.slint:66
+msgctxt "PortalDialog"
+msgid ""
+"If this folder doesn't exist anymore, for example because its drive is "
+"disconnected, choose \"Don't ask again\"."
+msgstr ""
+
+#: ui/components/portal_dialog.slint:77
+msgctxt "PortalDialog"
+msgid "Don't ask again"
+msgstr ""
+
+#: ui/components/portal_dialog.slint:85
+msgctxt "PortalDialog"
+msgid "Not now"
+msgstr ""
+
+#: ui/components/portal_dialog.slint:93
+msgctxt "PortalDialog"
+msgid "Grant access"
+msgstr ""
+
+#: ui/app.slint:63
 msgctxt "App"
 msgid "Games"
 msgstr "Mängud"
 
-#: ui/app.slint:71
+#: ui/app.slint:77
 msgctxt "App"
 msgid "Settings"
 msgstr "Seadistused"
 
-#: ui/app.slint:79
+#: ui/app.slint:85
 msgctxt "App"
 msgid "About"
 msgstr "Rakenduse teave"
@@ -435,12 +469,17 @@ msgctxt "NotificationLogic"
 msgid "Game name is too long"
 msgstr "Mängu nimi on liiga pikk"
 
-#: ui/logic/notification.slint:62
+#: ui/logic/notification.slint:58
+msgctxt "NotificationLogic"
+msgid "Flatpak can only access folders you grant. Select the folder shown."
+msgstr ""
+
+#: ui/logic/notification.slint:63
 msgctxt "NotificationLogic"
 msgid "Backed up {} games"
 msgstr "{} mängu on varundatud"
 
-#: ui/logic/notification.slint:63
+#: ui/logic/notification.slint:64
 msgctxt "NotificationLogic"
 msgid "Restored {} games"
 msgstr "{} mängu on taastatud"
