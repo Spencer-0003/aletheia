@@ -1,10 +1,13 @@
 // SPDX-FileCopyrightText: 2025-2026 Spencer
 // SPDX-License-Identifier: AGPL-3.0-only
 
-use crate::scanner::{Game, SteamScanner};
+use crate::scanner::SteamScanner;
 use std::env::{home_dir, var_os};
 use std::fs::read_dir;
 use std::path::{Path, PathBuf};
+
+#[cfg(all(unix, not(target_os = "macos")))]
+use crate::scanner::Game;
 
 #[cfg(all(unix, not(target_os = "macos")))]
 use std::ffi::OsString;

@@ -38,6 +38,8 @@ pub fn restore_game(game: &Game, db_entry: &GameDbEntry, config: &Config) -> Res
 
 pub fn restore_archive(reader: &ArchiveReader, game: &Game, db_entry: &GameDbEntry, config: &Config) -> Result<()> {
     let steam_id = config.steam_account_id.as_deref();
+
+    #[cfg(all(unix, not(target_os = "macos")))]
     let sandbox = sandbox_root(game);
 
     for entry in &reader.files {
