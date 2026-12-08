@@ -1423,8 +1423,10 @@ MiSide:
     steam: 2527500
 MikuPan:
   files:
+    linux:
+      - "{XDGData}/Mikompilation/MikuPan/BASLES-50821zero0/**/*"
     windows:
-      - "{GameRoot}/BASLUS-20388zero0/*"
+      - "{AppData}/Mikompilation/MikuPan/BASLES-50821zero0/**/*"
 Minecraft Dungeons:
   files:
     windows:
