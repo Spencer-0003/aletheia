@@ -629,6 +629,12 @@ DmC Devil May Cry:
       - "{SteamUserData}/220440/remote/*"
   store_ids:
     steam: 220440
+Drunken Goddress Reflux:
+  files:
+    windows:
+      - "{LocalLow}/AllianceArts/PUKEY_GODDESS_SHOT_TRICK/*"
+  store_ids:
+    steam: 4150720
 Dying Light:
   files:
     # TODO: Linux
