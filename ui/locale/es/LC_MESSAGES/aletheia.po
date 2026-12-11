@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-10-26 01:24+0000\n"
+"POT-Creation-Date: 2026-12-08 16:22+0000\n"
 "PO-Revision-Date: 2026-07-13 17:46+0000\n"
 "Last-Translator: Libre <6n0n1m0s@proton.me>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/aletheia/ui/es/"
@@ -13,106 +13,106 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.8.dev0\n"
 
-#: ui/screens/settings.slint:88
+#: ui/screens/settings.slint:85
 msgctxt "Settings"
 msgid "Game Data Location"
 msgstr "Ubicación de los datos del juego"
 
-#: ui/screens/settings.slint:91
+#: ui/screens/settings.slint:88
 msgctxt "Settings"
 msgid "Choose where your games will be saved"
 msgstr "Elige dónde se guardarán tus juegos"
 
-#: ui/screens/settings.slint:108
+#: ui/screens/settings.slint:105
 msgctxt "Settings"
 msgid "Browse"
 msgstr "Ojear"
 
-#: ui/screens/settings.slint:117
+#: ui/screens/settings.slint:114
 msgctxt "Settings"
 msgid "Steam Account"
 msgstr "Steam Cuenta"
 
-#: ui/screens/settings.slint:123
+#: ui/screens/settings.slint:120
 msgctxt "Settings"
 msgid "Choose the Steam account for your games"
 msgstr "Elige la cuenta de Steam para tus juegos"
 
-#: ui/screens/settings.slint:129
+#: ui/screens/settings.slint:126
 msgctxt "Settings"
 msgid "Only affects games that save in the Steam userdata directory"
 msgstr ""
 "Solo afecta a los juegos que están en el directorio de datos de usuario de "
 "Steam"
 
-#: ui/screens/settings.slint:139
+#: ui/screens/settings.slint:136
 msgctxt "Settings"
 msgid "Select an account…"
 msgstr "Seleccione una cuenta…"
 
-#: ui/screens/settings.slint:147
+#: ui/screens/settings.slint:144
 msgctxt "Settings"
 msgid "GameDB"
 msgstr "GameDB"
 
-#: ui/screens/settings.slint:150
+#: ui/screens/settings.slint:147
 msgctxt "Settings"
 msgid "Download the latest copy of the GameDB"
 msgstr "Descargar la última copia de GameDB"
 
-#: ui/screens/settings.slint:158
+#: ui/screens/settings.slint:155
 msgctxt "Settings"
 msgid "Update GameDB"
 msgstr "Actualizar GameDB"
 
-#: ui/screens/settings.slint:165
+#: ui/screens/settings.slint:162
 msgctxt "Settings"
 msgid "Backup Retention"
 msgstr "Retención del respaldo"
 
-#: ui/screens/settings.slint:168
+#: ui/screens/settings.slint:165
 msgctxt "Settings"
 msgid "How many backups to keep per game"
 msgstr "Cuantos respaldos mantener por juego"
 
-#: ui/screens/settings.slint:184
+#: ui/screens/settings.slint:181
 msgctxt "Settings"
 msgid "Updates"
 msgstr "Actualizaciones"
 
-#: ui/screens/settings.slint:187
+#: ui/screens/settings.slint:184
 msgctxt "Settings"
 msgid "Configure automatic update checking"
 msgstr "Configurar la comprobación automática de actualizaciones"
 
-#: ui/screens/settings.slint:197
+#: ui/screens/settings.slint:194
 msgctxt "Settings"
 msgid "Check for updates automatically"
 msgstr "Comprobar las actualizaciones automáticamente"
 
-#: ui/screens/settings.slint:213
+#: ui/screens/settings.slint:210
 msgctxt "Settings"
 msgid "Save"
 msgstr "Guardar"
 
-#: ui/screens/games.slint:32
+#: ui/screens/games.slint:29
 msgctxt "Games"
 msgid "No games found"
 msgstr "No se han encontrado juegos"
 
-#: ui/screens/games.slint:40
+#: ui/screens/games.slint:37
 msgctxt "Games"
 msgid ""
 "Only games in Aletheia's GameDB can be backed up. Update the GameDB from "
 "settings to add new ones."
 msgstr ""
 
-#: ui/screens/games.slint:55
+#: ui/screens/games.slint:51
 msgctxt "Games"
 msgid "Refresh"
 msgstr "Refrescar"
 
-#: ui/screens/games.slint:62
+#: ui/screens/games.slint:58
 #, fuzzy
 #| msgctxt "NotificationLogic"
 #| msgid "Failed to update GameDB"
@@ -120,37 +120,37 @@ msgctxt "Games"
 msgid "Contribute to the GameDB"
 msgstr "Ha habido un error al actualizar GameDB"
 
-#: ui/screens/games.slint:79
+#: ui/screens/games.slint:75
 msgctxt "Games"
 msgid "Search games…"
 msgstr "Buscar juegos…"
 
-#: ui/screens/games.slint:85
+#: ui/screens/games.slint:81
 msgctxt "Games"
 msgid "Selecting {} / {} games"
 msgstr "Seleccionando {} / {} juegos"
 
-#: ui/screens/games.slint:98
+#: ui/screens/games.slint:94
 msgctxt "Games"
 msgid "Backup"
 msgstr "Copia de seguridad"
 
-#: ui/screens/games.slint:106
+#: ui/screens/games.slint:102
 msgctxt "Games"
 msgid "Restore"
 msgstr "Restaurar"
 
-#: ui/screens/games.slint:115
+#: ui/screens/games.slint:111
 msgctxt "Games"
 msgid "Clear Selection"
 msgstr "Borrar la selección"
 
-#: ui/screens/games.slint:115
+#: ui/screens/games.slint:111
 msgctxt "Games"
 msgid "Select All"
 msgstr "Seleccionar todo"
 
-#: ui/screens/games.slint:116
+#: ui/screens/games.slint:112
 #, fuzzy
 #| msgctxt "Games"
 #| msgid "{} Filtered"
@@ -158,7 +158,7 @@ msgctxt "Games"
 msgid "Clear Filtered"
 msgstr "{} Filtrados"
 
-#: ui/screens/games.slint:116
+#: ui/screens/games.slint:112
 #, fuzzy
 #| msgctxt "Dropdown"
 #| msgid "Selected"
@@ -166,44 +166,44 @@ msgctxt "Games"
 msgid "Select Filtered"
 msgstr "Seleccionado"
 
-#: ui/screens/about.slint:31
+#: ui/screens/about.slint:28
 msgctxt "About"
 msgid "Application Info"
 msgstr "Información de la aplicación"
 
-#: ui/screens/about.slint:44
+#: ui/screens/about.slint:41
 msgctxt "About"
 msgid "Aletheia is an open-source game save backup tool"
 msgstr ""
 "Aletheia es una herramienta de código abierto para hacer copias de seguridad "
 "de partidas guardadas de videojuegos"
 
-#: ui/screens/about.slint:50
+#: ui/screens/about.slint:47
 msgctxt "About"
 msgid "Version: {}"
 msgstr "Versión: {}"
 
-#: ui/screens/about.slint:56
+#: ui/screens/about.slint:53
 msgctxt "About"
 msgid "License: {}"
 msgstr "Licencia: {}"
 
-#: ui/screens/about.slint:62
+#: ui/screens/about.slint:59
 msgctxt "About"
 msgid "Logo by: {}"
 msgstr "Logotipo de: {}"
 
-#: ui/screens/about.slint:74
+#: ui/screens/about.slint:72
 msgctxt "About"
 msgid "View Source Code"
 msgstr "Ver código fuente"
 
-#: ui/screens/about.slint:81
+#: ui/screens/about.slint:79
 msgctxt "About"
 msgid "View License"
 msgstr "Ver licencia"
 
-#: ui/screens/about.slint:88
+#: ui/screens/about.slint:86
 msgctxt "About"
 msgid "Support the Project"
 msgstr "Apoya al proyecto"
@@ -370,17 +370,51 @@ msgctxt "Dropdown"
 msgid "Selected"
 msgstr "Seleccionado"
 
-#: ui/app.slint:57
+#: ui/components/portal_dialog.slint:33
+msgctxt "PortalDialog"
+msgid "Allow access to a folder"
+msgstr ""
+
+#: ui/components/portal_dialog.slint:40
+msgctxt "PortalDialog"
+msgid ""
+"Aletheia can't see the folder below from inside Flatpak. Grant access to "
+"include the games stored there."
+msgstr ""
+
+#: ui/components/portal_dialog.slint:66
+msgctxt "PortalDialog"
+msgid ""
+"If this folder doesn't exist anymore, for example because its drive is "
+"disconnected, choose \"Don't ask again\"."
+msgstr ""
+
+#: ui/components/portal_dialog.slint:77
+msgctxt "PortalDialog"
+msgid "Don't ask again"
+msgstr ""
+
+#: ui/components/portal_dialog.slint:85
+msgctxt "PortalDialog"
+msgid "Not now"
+msgstr ""
+
+#: ui/components/portal_dialog.slint:93
+msgctxt "PortalDialog"
+msgid "Grant access"
+msgstr ""
+
+#: ui/app.slint:63
 msgctxt "App"
 msgid "Games"
 msgstr "Juegos"
 
-#: ui/app.slint:71
+#: ui/app.slint:77
 msgctxt "App"
 msgid "Settings"
 msgstr "Configuración"
 
-#: ui/app.slint:79
+#: ui/app.slint:85
 msgctxt "App"
 msgid "About"
 msgstr "Información"
@@ -485,12 +519,17 @@ msgctxt "NotificationLogic"
 msgid "Game name is too long"
 msgstr ""
 
-#: ui/logic/notification.slint:62
+#: ui/logic/notification.slint:58
+msgctxt "NotificationLogic"
+msgid "Flatpak can only access folders you grant. Select the folder shown."
+msgstr ""
+
+#: ui/logic/notification.slint:63
 msgctxt "NotificationLogic"
 msgid "Backed up {} games"
 msgstr "Se respaldaron {} juegos"
 
-#: ui/logic/notification.slint:63
+#: ui/logic/notification.slint:64
 msgctxt "NotificationLogic"
 msgid "Restored {} games"
 msgstr "Se restauraron {} juegos"

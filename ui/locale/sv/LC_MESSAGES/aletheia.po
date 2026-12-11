@@ -1,0 +1,517 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2026-12-08 16:22+0000\n"
+"PO-Revision-Date: 2026-12-09 21:30+0000\n"
+"Last-Translator: bittin1ddc447d824349b2 "
+"<bittin1ddc447d824349b2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/aletheia/ui/sv/>"
+"\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
+
+#: ui/screens/settings.slint:85
+msgctxt "Settings"
+msgid "Game Data Location"
+msgstr "Plats för säkerhetskopior"
+
+#: ui/screens/settings.slint:88
+msgctxt "Settings"
+msgid "Choose where your games will be saved"
+msgstr "Välj var säkerhetskopiorna av dina spel ska sparas"
+
+#: ui/screens/settings.slint:105
+msgctxt "Settings"
+msgid "Browse"
+msgstr "Bläddra"
+
+#: ui/screens/settings.slint:114
+msgctxt "Settings"
+msgid "Steam Account"
+msgstr "Steam-konto"
+
+#: ui/screens/settings.slint:120
+msgctxt "Settings"
+msgid "Choose the Steam account for your games"
+msgstr "Välj vilket Steam-konto som ska användas för dina spel"
+
+#: ui/screens/settings.slint:126
+msgctxt "Settings"
+msgid "Only affects games that save in the Steam userdata directory"
+msgstr "Påverkar bara spel som sparar i Steams användardatakatalog"
+
+#: ui/screens/settings.slint:136
+msgctxt "Settings"
+msgid "Select an account…"
+msgstr "Välj ett konto…"
+
+#: ui/screens/settings.slint:144
+msgctxt "Settings"
+msgid "GameDB"
+msgstr "GameDB"
+
+#: ui/screens/settings.slint:147
+msgctxt "Settings"
+msgid "Download the latest copy of the GameDB"
+msgstr "Hämta den senaste versionen av GameDB"
+
+#: ui/screens/settings.slint:155
+msgctxt "Settings"
+msgid "Update GameDB"
+msgstr "Uppdatera GameDB"
+
+#: ui/screens/settings.slint:162
+msgctxt "Settings"
+msgid "Backup Retention"
+msgstr "Antal säkerhetskopior"
+
+#: ui/screens/settings.slint:165
+msgctxt "Settings"
+msgid "How many backups to keep per game"
+msgstr "Hur många säkerhetskopior som ska behållas per spel"
+
+#: ui/screens/settings.slint:181
+msgctxt "Settings"
+msgid "Updates"
+msgstr "Uppdateringar"
+
+#: ui/screens/settings.slint:184
+msgctxt "Settings"
+msgid "Configure automatic update checking"
+msgstr "Anpassa den automatiska sökningen efter uppdateringar"
+
+#: ui/screens/settings.slint:194
+msgctxt "Settings"
+msgid "Check for updates automatically"
+msgstr "Sök automatiskt efter uppdateringar"
+
+#: ui/screens/settings.slint:210
+msgctxt "Settings"
+msgid "Save"
+msgstr "Spara"
+
+#: ui/screens/games.slint:29
+msgctxt "Games"
+msgid "No games found"
+msgstr "Inga spel hittades"
+
+#: ui/screens/games.slint:37
+msgctxt "Games"
+msgid ""
+"Only games in Aletheia's GameDB can be backed up. Update the GameDB from "
+"settings to add new ones."
+msgstr ""
+"Det går bara att säkerhetskopiera spel som finns i Aletheias GameDB. "
+"Uppdatera GameDB i inställningarna för att lägga till fler spel."
+
+#: ui/screens/games.slint:51
+msgctxt "Games"
+msgid "Refresh"
+msgstr "Uppdatera"
+
+#: ui/screens/games.slint:58
+msgctxt "Games"
+msgid "Contribute to the GameDB"
+msgstr "Bidra till GameDB"
+
+#: ui/screens/games.slint:75
+msgctxt "Games"
+msgid "Search games…"
+msgstr "Sök efter spel…"
+
+#: ui/screens/games.slint:81
+msgctxt "Games"
+msgid "Selecting {} / {} games"
+msgstr "Markerar {} av {} spel"
+
+#: ui/screens/games.slint:94
+msgctxt "Games"
+msgid "Backup"
+msgstr "Säkerhetskopiera"
+
+#: ui/screens/games.slint:102
+msgctxt "Games"
+msgid "Restore"
+msgstr "Återställ"
+
+#: ui/screens/games.slint:111
+msgctxt "Games"
+msgid "Clear Selection"
+msgstr "Avmarkera alla"
+
+#: ui/screens/games.slint:111
+msgctxt "Games"
+msgid "Select All"
+msgstr "Markera alla"
+
+#: ui/screens/games.slint:112
+msgctxt "Games"
+msgid "Clear Filtered"
+msgstr "Avmarkera filtrerade"
+
+#: ui/screens/games.slint:112
+msgctxt "Games"
+msgid "Select Filtered"
+msgstr "Markera filtrerade"
+
+#: ui/screens/about.slint:28
+msgctxt "About"
+msgid "Application Info"
+msgstr "Programinformation"
+
+#: ui/screens/about.slint:41
+msgctxt "About"
+msgid "Aletheia is an open-source game save backup tool"
+msgstr ""
+"Aletheia är ett verktyg med öppen källkod för säkerhetskopiering av "
+"spelsparfiler"
+
+#: ui/screens/about.slint:47
+msgctxt "About"
+msgid "Version: {}"
+msgstr "Version: {}"
+
+#: ui/screens/about.slint:53
+msgctxt "About"
+msgid "License: {}"
+msgstr "Licens: {}"
+
+#: ui/screens/about.slint:59
+msgctxt "About"
+msgid "Logo by: {}"
+msgstr "Logotyp: {}"
+
+#: ui/screens/about.slint:72
+msgctxt "About"
+msgid "View Source Code"
+msgstr "Visa källkod"
+
+#: ui/screens/about.slint:79
+msgctxt "About"
+msgid "View License"
+msgstr "Visa licens"
+
+#: ui/screens/about.slint:86
+msgctxt "About"
+msgid "Support the Project"
+msgstr "Stöd projektet"
+
+#: ui/first_time_setup.slint:37
+msgctxt "FirstTimeSetupContent"
+msgid "Welcome to Aletheia"
+msgstr "Välkommen till Aletheia"
+
+#: ui/first_time_setup.slint:45
+msgctxt "FirstTimeSetupContent"
+msgid "Let's get you set up. You can change these settings at any time."
+msgstr ""
+"Nu ställer vi in Aletheia. Du kan ändra de här inställningarna när som helst."
+
+#: ui/first_time_setup.slint:63
+msgctxt "FirstTimeSetupContent"
+msgid "Backup Location"
+msgstr "Plats för säkerhetskopior"
+
+#: ui/first_time_setup.slint:70
+msgctxt "FirstTimeSetupContent"
+msgid "Where your game saves will be stored on disk."
+msgstr "Här sparas säkerhetskopiorna av dina spelsparfiler."
+
+#: ui/first_time_setup.slint:85
+msgctxt "FirstTimeSetupContent"
+msgid "Browse"
+msgstr "Bläddra"
+
+#: ui/first_time_setup.slint:104
+msgctxt "FirstTimeSetupContent"
+msgid "Backup Retention"
+msgstr "Antal säkerhetskopior"
+
+#: ui/first_time_setup.slint:111
+msgctxt "FirstTimeSetupContent"
+msgid "How many backups to keep per game."
+msgstr "Hur många säkerhetskopior som ska behållas per spel."
+
+#: ui/first_time_setup.slint:132
+msgctxt "FirstTimeSetup"
+msgid "Aletheia - First Time Setup"
+msgstr "Aletheia – Förstagångsinställning"
+
+#: ui/first_time_setup.slint:165
+msgctxt "FirstTimeSetup"
+msgid "Steam Account"
+msgstr "Steam-konto"
+
+#: ui/first_time_setup.slint:172
+msgctxt "FirstTimeSetup"
+msgid "Used to locate saves stored in Steam's userdata directory."
+msgstr "Används för att hitta spelsparfiler i Steams användardatakatalog."
+
+#: ui/first_time_setup.slint:179
+msgctxt "FirstTimeSetup"
+msgid "Select an account…"
+msgstr "Välj ett konto…"
+
+#: ui/first_time_setup.slint:200
+msgctxt "FirstTimeSetup"
+msgid "Continue"
+msgstr "Fortsätt"
+
+#: ui/restore_dialog.slint:11
+msgctxt "RestoreDialog"
+msgid "Aletheia - Restore backup"
+msgstr "Aletheia – Återställ säkerhetskopia"
+
+#: ui/restore_dialog.slint:31
+msgctxt "RestoreDialog"
+msgid "Restore backup"
+msgstr "Återställ säkerhetskopia"
+
+#: ui/restore_dialog.slint:39
+msgctxt "RestoreDialog"
+msgid "Are you sure you want to restore {}?"
+msgstr "Vill du verkligen återställa {}?"
+
+#: ui/restore_dialog.slint:73
+msgctxt "RestoreDialog"
+msgid "This will overwrite any existing save data."
+msgstr "Befintliga spardata skrivs över."
+
+#: ui/restore_dialog.slint:87
+msgctxt "RestoreDialog"
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: ui/restore_dialog.slint:87
+msgctxt "RestoreDialog"
+msgid "Close"
+msgstr "Stäng"
+
+#: ui/restore_dialog.slint:95
+msgctxt "RestoreDialog"
+msgid "Restore"
+msgstr "Återställ"
+
+#: ui/components/backup_list_dialog.slint:28
+msgctxt "BackupListDialog"
+msgid "Restore"
+msgstr "Återställ"
+
+#: ui/components/backup_list_dialog.slint:90
+msgctxt "BackupListDialog"
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: ui/components/dropdown.slint:10
+msgctxt "Dropdown"
+msgid "Select an option…"
+msgstr "Välj ett alternativ…"
+
+#: ui/components/dropdown.slint:85
+msgctxt "Dropdown"
+msgid "Dropdown options"
+msgstr "Alternativ i listrutan"
+
+#: ui/components/dropdown.slint:126
+msgctxt "Dropdown"
+msgid "Selected"
+msgstr "Vald"
+
+#: ui/components/portal_dialog.slint:33
+msgctxt "PortalDialog"
+msgid "Allow access to a folder"
+msgstr "Tillåt åtkomst till en mapp"
+
+#: ui/components/portal_dialog.slint:40
+msgctxt "PortalDialog"
+msgid ""
+"Aletheia can't see the folder below from inside Flatpak. Grant access to "
+"include the games stored there."
+msgstr ""
+"Aletheia kan inte se mappen nedan inifrån Flatpak. Bevilja åtkomst för att "
+"inkludera spelen som lagras där."
+
+#: ui/components/portal_dialog.slint:66
+msgctxt "PortalDialog"
+msgid ""
+"If this folder doesn't exist anymore, for example because its drive is "
+"disconnected, choose \"Don't ask again\"."
+msgstr ""
+"Om den här mappen inte längre finns, till exempel för att dess hårddisk är "
+"frånkopplad, välj \"Fråga inte igen\"."
+
+#: ui/components/portal_dialog.slint:77
+msgctxt "PortalDialog"
+msgid "Don't ask again"
+msgstr "Fråga inte igen"
+
+#: ui/components/portal_dialog.slint:85
+msgctxt "PortalDialog"
+msgid "Not now"
+msgstr "Inte nu"
+
+#: ui/components/portal_dialog.slint:93
+msgctxt "PortalDialog"
+msgid "Grant access"
+msgstr "Bevilja åtkomst"
+
+#: ui/app.slint:63
+msgctxt "App"
+msgid "Games"
+msgstr "Spel"
+
+#: ui/app.slint:77
+msgctxt "App"
+msgid "Settings"
+msgstr "Inställningar"
+
+#: ui/app.slint:85
+msgctxt "App"
+msgid "About"
+msgstr "Om"
+
+#: ui/updater.slint:9
+msgctxt "Updater"
+msgid "Aletheia - Updater"
+msgstr "Aletheia – Uppdaterare"
+
+#: ui/updater.slint:26
+msgctxt "Updater"
+msgid "Update Available"
+msgstr "Uppdatering tillgänglig"
+
+#: ui/updater.slint:48
+msgctxt "Updater"
+msgid "Current"
+msgstr "Aktuell"
+
+#: ui/updater.slint:75
+msgctxt "Updater"
+msgid "New"
+msgstr "Ny"
+
+#: ui/updater.slint:97
+msgctxt "Updater"
+msgid "What's New"
+msgstr "Nyheter"
+
+#: ui/updater.slint:132
+msgctxt "Updater"
+msgid "Skip"
+msgstr "Hoppa över"
+
+#: ui/updater.slint:140
+msgctxt "Updater"
+msgid "Download"
+msgstr "Hämta"
+
+#: ui/logic/notification.slint:45
+msgctxt "NotificationLogic"
+msgid "Set your Steam account in settings"
+msgstr "Ange ditt Steam-konto i inställningarna"
+
+#: ui/logic/notification.slint:46
+msgctxt "NotificationLogic"
+msgid "Backup directory does not exist"
+msgstr "Katalogen för säkerhetskopior finns inte"
+
+#: ui/logic/notification.slint:47
+msgctxt "NotificationLogic"
+msgid "Successfully saved settings"
+msgstr "Inställningarna har sparats"
+
+#: ui/logic/notification.slint:48
+msgctxt "NotificationLogic"
+msgid "Successfully updated GameDB"
+msgstr "GameDB har uppdaterats"
+
+#: ui/logic/notification.slint:49
+msgctxt "NotificationLogic"
+msgid "GameDB is already up to date"
+msgstr "GameDB är redan uppdaterad"
+
+#: ui/logic/notification.slint:50
+msgctxt "NotificationLogic"
+msgid "Failed to update GameDB"
+msgstr "Det gick inte att uppdatera GameDB"
+
+#: ui/logic/notification.slint:51
+msgctxt "NotificationLogic"
+msgid "Archive corrupted"
+msgstr "Arkivet är skadat"
+
+#: ui/logic/notification.slint:52
+msgctxt "NotificationLogic"
+msgid "Invalid archive"
+msgstr "Ogiltigt arkiv"
+
+#: ui/logic/notification.slint:53
+msgctxt "NotificationLogic"
+msgid "I/O error"
+msgstr "I/O-fel"
+
+#: ui/logic/notification.slint:54
+msgctxt "NotificationLogic"
+msgid "Unsupported archive version"
+msgstr "Arkivversionen stöds inte"
+
+#: ui/logic/notification.slint:55
+msgctxt "NotificationLogic"
+msgid "No backups found"
+msgstr "Inga säkerhetskopior hittades"
+
+#: ui/logic/notification.slint:56
+msgctxt "NotificationLogic"
+msgid "Game is not installed"
+msgstr "Spelet är inte installerat"
+
+#: ui/logic/notification.slint:57
+msgctxt "NotificationLogic"
+msgid "Game name is too long"
+msgstr "Spelnamnet är för långt"
+
+#: ui/logic/notification.slint:58
+msgctxt "NotificationLogic"
+msgid "Flatpak can only access folders you grant. Select the folder shown."
+msgstr ""
+"Flatpak kan bara komma åt mappar som du beviljar. Välj mappen som visas."
+
+#: ui/logic/notification.slint:63
+msgctxt "NotificationLogic"
+msgid "Backed up {} games"
+msgstr "Säkerhetskopierade {} spel"
+
+#: ui/logic/notification.slint:64
+msgctxt "NotificationLogic"
+msgid "Restored {} games"
+msgstr "Återställde {} spel"
+
+#: ui/logic/restore.slint:11
+msgctxt "RestoreLogic"
+msgid "You do not have {} installed, install it first and try again."
+msgstr "Du har inte {} installerat. Installera spelet och försök igen."
+
+#: ui/logic/restore.slint:12
+msgctxt "RestoreLogic"
+msgid "Archive corrupted"
+msgstr "Arkivet är skadat"
+
+#: ui/logic/restore.slint:13
+msgctxt "RestoreLogic"
+msgid "Invalid archive"
+msgstr "Ogiltigt arkiv"
+
+#: ui/logic/restore.slint:14
+msgctxt "RestoreLogic"
+msgid "I/O error"
+msgstr "I/O-fel"
+
+#: ui/logic/restore.slint:15
+msgctxt "RestoreLogic"
+msgid "Unsupported archive version"
+msgstr "Arkivversionen stöds inte"
