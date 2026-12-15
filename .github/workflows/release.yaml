@@ -35,7 +35,7 @@ jobs:
           key: ${{ matrix.os }}-${{ matrix.target }}
 
       - name: Build binary
-        run: cargo build --release --features bundled_sqlite,updater --target=${{ matrix.target }} && cp target/${{ matrix.target }}/release/aletheia target/${{ matrix.target }}/release/${{ matrix.artifact }}
+        run: cargo build --release --locked --features bundled_sqlite,updater --target=${{ matrix.target }} && cp target/${{ matrix.target }}/release/aletheia target/${{ matrix.target }}/release/${{ matrix.artifact }}
 
       - name: Build AppImage
         run: |
@@ -86,10 +86,10 @@ jobs:
           key: windows
 
       - name: Build x64
-        run: cargo build --release --features updater --target=x86_64-pc-windows-msvc; Rename-Item "target\x86_64-pc-windows-msvc\release\aletheia.exe" "aletheia-windows-x64.exe"
+        run: cargo build --release --locked --features updater --target=x86_64-pc-windows-msvc; Rename-Item "target\x86_64-pc-windows-msvc\release\aletheia.exe" "aletheia-windows-x64.exe"
 
       - name: Build ARM
-        run: rustup target add aarch64-pc-windows-msvc; cargo build --release --features updater --target aarch64-pc-windows-msvc; Rename-Item "target\aarch64-pc-windows-msvc\release\aletheia.exe" "aletheia-windows-aarch64.exe"
+        run: rustup target add aarch64-pc-windows-msvc; cargo build --release --locked --features updater --target aarch64-pc-windows-msvc; Rename-Item "target\aarch64-pc-windows-msvc\release\aletheia.exe" "aletheia-windows-aarch64.exe"
 
       - name: Upload x64 artifact
         uses: actions/upload-artifact@v7
@@ -143,7 +143,7 @@ jobs:
         uses: Swatinem/rust-cache@v2
 
       - name: Build
-        run: cargo build --release --features updater --target=aarch64-apple-darwin
+        run: cargo build --release --locked --features updater --target=aarch64-apple-darwin
 
       - name: Create app bundle
         run: |
