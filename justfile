@@ -3,7 +3,7 @@
 
 [linux]
 install:
-  cargo build --release
+  cargo build --release --locked
   sudo install -Dm755 target/release/aletheia /usr/bin
   sudo install -Dm644 resources/linux/completions/aletheia.bash /usr/share/bash-completion/completions/aletheia
   sudo install -Dm644 resources/linux/completions/aletheia.fish /usr/share/fish/vendor_completions.d
@@ -37,7 +37,7 @@ uninstall_flatpak:
 
 [macos]
 install:
-  cargo build --release
+  cargo build --release --locked
   mkdir -p Aletheia.app/Contents/{MacOS,Resources}
   cp target/release/aletheia Aletheia.app/Contents/MacOS
   cp resources/mac/aletheia.icns Aletheia.app/Contents/Resources

@@ -43,7 +43,7 @@ modules:
   - name: aletheia
     buildsystem: simple
     build-commands:
-      - cargo build --release --features updater
+      - cargo build --release --locked --features updater
       - install -Dm755 ${FLATPAK_BUILDER_BUILDDIR}/target/release/aletheia ${FLATPAK_DEST}/bin/aletheia
     post-install:
       - install -Dm644 ${FLATPAK_BUILDER_BUILDDIR}/resources/linux/moe.spencer.Aletheia.desktop ${FLATPAK_DEST}/share/applications/moe.spencer.Aletheia.desktop
