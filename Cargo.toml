@@ -14,6 +14,7 @@ codegen-units = 1
 opt-level = 3
 lto = true
 strip = true
+trim-paths = "object"
 
 [features]
 bundled_sqlite = ["rusqlite/bundled"] # Ubuntu 22.04 doesn't ship the required SQLite version, remove ASAP
